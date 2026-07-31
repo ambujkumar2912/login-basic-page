@@ -1,0 +1,43 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    background-color: rgba(18, 24, 37, 0.701);
+    color: white;
+    background-image: url(image.png);
+    background-position: cover;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container {
+     width: 400px;
+    height: 500px;
+     border: 1px solid  white;
+     padding: 30px;
+}
+.header {
+    text-align: center;
+    font-size: 14px;
+}
+
+.form{
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+border-radius: 10px;
+ font-size: 16px; } 
